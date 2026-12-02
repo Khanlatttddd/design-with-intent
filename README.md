@@ -13,8 +13,10 @@ Choose one installation method. If you already have `design-with-intent` install
 Enter this request in Codex:
 
 ```text
-$skill-installer Install https://github.com/Khanlatttddd/design-with-intent from the repository root as design-with-intent, including agents/ and references/.
+$skill-installer Install https://github.com/Khanlatttddd/design-with-intent from the repository root as design-with-intent. Use the archive download method (--method download) to include agents/ and references/.
 ```
+
+If archive downloads are unavailable, use the Git commands in the next section.
 
 ### Install with Git
 
